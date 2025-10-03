@@ -1,1 +1,3 @@
 # Cut-the-sticks--Algo
+
+This problem where given an array of stick lengths, the task is to repeatedly cut sticks by the shortest length and record how many sticks remain after each cut until none are left. The main function reads the number of sticks n and their lengths, processes input using helper functions ltrim, rtrim, and split to parse and clean the input, then stores the lengths in a vector arr. This vector is passed to the cutTheSticks function, which is currently unimplemented but will contain the logic to perform the cutting operations and return the number of sticks remaining after each cut as a vector. The results are then output line by line to a file. The helper functions handle trimming whitespace and splitting strings for robust input processing.
